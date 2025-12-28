@@ -30,3 +30,53 @@
 *.exe
 *.out
 *.app
+
+# Visual Studio
+.idea/*
+.vs/*
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+Debug/
+Release/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+
+# Visual Studio profiler
+*.psess
+*.vsp
+*.vspx
+
+# Visual Studio cache/options
+.vs/
+*.suo
+*.user
+*.userosscache
+
+# Build logs and intermediate files
+*.tlog
+*.log
+*.idb
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.cache
+*.cachefile
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
